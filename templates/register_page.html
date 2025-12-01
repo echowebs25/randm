@@ -1,0 +1,54 @@
+{%extends "base.html" %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<div id="vanta-bg"></div>
+
+
+<div class="register-container">
+    <h2>Create an Account</h2>
+
+    <form method="POST">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <br>
+        <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="/login">Login here</a>.</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.topology.min.js"></script>
+  <script>
+    VANTA.TOPOLOGY({
+      el: "#vanta-bg",
+      mouseControls: true,
+      touchControls: true,
+      gyroControls: false,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      scaleMobile: 1.00,
+      color: 0x89cff0,
+      backgroundColor: 0xfaf9f6,
+      spacing: 25.00,
+      chaos: 0.5,
+      maxDistance: 30.00,
+      points: 12.00,
+      backgroundAlpha: 1.00,
+      speed: 20,
+      waveSpeed: 0.25,
+      amplitude: 0.65,
+      fadeDuration: 600
+    })
+  </script>
+
+
+{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <div id="vanta-bg"></div>
+
+  <div class="page-content">
+    <div class="header">
+      <h1>Counselling Website</h1>
+      <p>Creating a calm and welcoming environment</p>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <h2>Find a Therapist</h2>
+        <p>Search for a therapist by speciality, rating, or availability.</p>
+        <button>Search</button>
+      </div>
+
+      <div class="card">
+        <h2>Your Upcoming Appointments</h2>
+        <p>No appointments scheduled yet.</p> 
+        <button>Book Appointment</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.topology.min.js"></script>
+  <script>
+    VANTA.TOPOLOGY({
+      el: "#vanta-bg",
+      mouseControls: false,
+      touchControls: false,
+      gyroControls: false,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      scaleMobile: 1.00,
+      color: 0x89cff0,
+      backgroundColor: 0xfaf9f6,
+      spacing: 50.00,
+      chaos: 0.1,
+      maxDistance: 15.00,
+      points: 5.00,
+      backgroundAlpha: 1.00,
+      speed: 1,
+      waveSpeed: 0.15,
+      amplitude: 0.15,
+      fadeDuration: 100
+    })
+  </script>
+
+{% endblock %}
